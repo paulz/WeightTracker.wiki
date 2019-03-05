@@ -40,6 +40,7 @@
 * Computed properties for reuse
 * No waste
     * empty delegate
+    * simple build settings per target, reusing project settings
     * separate protocol implementations into extensions
     * force unwrapped Optionals guaranteed by tests
 
