@@ -37,6 +37,7 @@
 * Generics
     * Init pattern to configure values
     * Register generic initializers, while resolving specific
+* Computed properties for reuse
 * No waste
     * empty delegate
     * separate protocol implementations into extensions
