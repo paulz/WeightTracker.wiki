@@ -6,6 +6,7 @@
 * Core Data
     * NSPersistentContainer simplifies the creation and management of the Core Data stack
     * No errors are thrown to the user, optimistic completion
+    * faster data load before the view loads
 * SwiftLint
     * autocorrect build phase
 * Cocoapods
