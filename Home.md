@@ -20,12 +20,17 @@
     * Separate build and test scripts
     * Automated coverage report
 * BDD specifications
-* UI Tests cover 100%
+    * Same frameworks for unit and integration tests
+* UI Tests
+    * recordable XCUIApplication based
+    * cover 100% of the code
+    * ordered spec contexts to reuse state
+    * spec configuration for setup
+    * Clean state application data using `.xcappdata`
+    * use launch environment to control app state
+    * verify persistence between app launches
 * Stable random using seed
-* Clean state application data using `.xcappdata`
-* use launch environment to control app state
 * AppSpecs to write unit tests using Application Tests and Specs
-* verify persistence between app launches
 
 ## Code 
 * Generics
@@ -34,3 +39,5 @@
 * No waste
     * empty delegate
     * separate protocol implementations into extensions
+    * force unwrapped Optionals guaranteed by tests
+
